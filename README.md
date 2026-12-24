@@ -117,7 +117,7 @@ The settings to retune for another robot or course are at the top of the sketch:
 
 **What we would change:** a fixed stopping distance only works at the speed it was tuned for, and that speed drops as the battery drains. Slowing down in proportion to the remaining distance would need far less retuning.
 
-The full story is in the [project report](docs/report.pdf). Its appendix E is replaced here by [docs/drawings](docs/drawings/README.md).
+The full story is in the [project report](docs/report.pdf).
 
 ## Repository layout
 
