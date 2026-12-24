@@ -12,7 +12,7 @@ A 234 g robot that drives over a bump and a ramp, stops in front of a wall, thro
 
 <div align="center">
 
-<a href="docs/media/graded-run.mp4"><img src="docs/media/graded-run.gif" width="480" alt="The robot crossing the bump and ramp, throwing the ball over the wall and reversing back"></a>
+<a href="docs/media/graded-run.mp4"><img src="docs/media/graded-run.gif" width="600" alt="The robot crossing the bump and ramp, throwing the ball over the wall and reversing back"></a>
 
 *Final graded run ([video](docs/media/graded-run.mp4), no sound)*
 
